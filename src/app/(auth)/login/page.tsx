@@ -10,7 +10,7 @@ export default function LoginPage() {
   const router = useRouter();
   const { login } = useAuthStore();
   const brand = useFranchiseStore((s) => s.brand);
-  const [email, setEmail] = useState("owner@partner.letslivetours.com");
+  const [email, setEmail] = useState("owner@happyholidays.example");
   const [password, setPassword] = useState("franchise123");
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
@@ -58,15 +58,12 @@ export default function LoginPage() {
               <img src={brand.logoUrl} alt={brand.brandName} className="max-h-full max-w-full object-contain" />
             </div>
           )}
-          <span className="inline-block px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest bg-amber-500/20 text-amber-300 border border-amber-500/30 mb-3">
-            Offline Preview · Mock Data &amp; Creds
-          </span>
           <h1 className="text-2xl font-bold text-white tracking-wide">
             {brand.brandPrefix}
             <span className="text-cyan-400"> {brand.brandSuffix || "Partner"}</span>
           </h1>
           <p className="text-slate-400 text-sm mt-1.5">
-            White-Label Franchise CRM &amp; Ops Replica (Zero Backend Connection Required)
+            Franchise Partner Portal
           </p>
         </div>
 
@@ -131,10 +128,10 @@ export default function LoginPage() {
             </button>
           </form>
 
-          {/* 1-Click Mock Account Switcher */}
+          {/* Quick Account Switcher */}
           <div className="pt-4 border-t border-slate-100 space-y-2">
             <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400 text-center">
-              Quick Mock Sign-In (Password: <span className="font-mono text-slate-600">franchise123</span>)
+              Quick Sign-In
             </p>
             <div className="grid grid-cols-2 gap-2">
               {FRANCHISE_MOCK_ACCOUNTS.map((acct) => (

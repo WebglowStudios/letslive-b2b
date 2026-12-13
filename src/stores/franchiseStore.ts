@@ -97,24 +97,24 @@ interface FranchiseState {
   resetFranchiseDemo: () => void;
 }
 
-const STORAGE_KEY = "letslive_franchise_portal_state_v1";
+const STORAGE_KEY = "letslive_franchise_portal_state_v2";
 
 const DEFAULT_BRAND: FranchiseBrandConfig = {
-  tenantId: "tenant-apex-001",
-  slug: "apex-holidays",
-  brandName: "Apex Holidays",
-  brandPrefix: "Apex",
-  brandSuffix: "Franchise",
-  tagline: "Curated Journeys Under Your Own Brand",
-  logoUrl: "/logo.png",
+  tenantId: "tenant-happy-001",
+  slug: "happy-holidays",
+  brandName: "Happy Holidays",
+  brandPrefix: "Happy",
+  brandSuffix: "Holidays",
+  tagline: "Every Journey, A Memory Forever",
+  logoUrl: "/happy-holidays-logo.svg",
   primaryColor: "#004d5e",
   secondaryColor: "#007a96",
   accentColor: "#F5A623",
   supportPhone: "+91 98200 55443",
-  supportEmail: "desk@apexholidays.example",
+  supportEmail: "hello@happyholidays.example",
   officeAddress: "Baner High Street, Pune, Maharashtra 411045",
   gstin: "27AABCA1234F1Z9",
-  bankAccountName: "APEX HOLIDAYS LLP",
+  bankAccountName: "HAPPY HOLIDAYS LLP",
   bankAccountNumber: "004205009182",
   bankIfsc: "ICIC0000042",
   bankName: "ICICI Bank · Baner Branch",
@@ -395,8 +395,8 @@ export function getActiveFranchiseBrand(): FranchiseBrandConfig {
 }
 
 export function resolveFranchisePdfLogo(logoUrl?: string): string {
-  const url = (logoUrl || "/logo.png").trim();
-  if (!url) return typeof window !== "undefined" && window.location?.origin ? `${window.location.origin}/logo.png` : "/logo.png";
+  const url = (logoUrl || "/happy-holidays-logo.svg").trim();
+  if (!url) return typeof window !== "undefined" && window.location?.origin ? `${window.location.origin}/happy-holidays-logo.svg` : "/happy-holidays-logo.svg";
   if (url.startsWith("data:") || url.startsWith("http://") || url.startsWith("https://")) {
     return url;
   }

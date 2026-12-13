@@ -97,7 +97,7 @@ export default function SettingsPage() {
             type="button"
             onClick={() => {
               resetFranchiseDemo();
-              flashSaved("Restored default Apex Holidays preview branding");
+              flashSaved("Settings reset to defaults");
             }}
             className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer"
           >
@@ -160,7 +160,7 @@ export default function SettingsPage() {
                 <button
                   type="button"
                   onClick={() => {
-                    updateBrand({ logoUrl: "/logo.png" });
+                    updateBrand({ logoUrl: "/happy-holidays-logo.svg" });
                     flashSaved("Reverted to default logo");
                   }}
                   className="px-3 py-2 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-600 hover:bg-slate-100 cursor-pointer"
@@ -175,7 +175,7 @@ export default function SettingsPage() {
                 </label>
                 <input
                   type="text"
-                  value={brand.logoUrl.startsWith("data:") ? "(Uploaded Custom PNG Data URL)" : brand.logoUrl}
+                  value={brand.logoUrl.startsWith("data:") ? "(Uploaded Custom Logo — Data URL)" : brand.logoUrl}
                   onChange={(e) => {
                     if (!brand.logoUrl.startsWith("data:")) {
                       updateBrand({ logoUrl: e.target.value });

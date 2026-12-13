@@ -165,7 +165,7 @@ export function generateBookingPdf(booking: BookingData): void {
   doc.setFont("helvetica", "bold");
   doc.setFontSize(14);
   doc.setTextColor(...C.white);
-  doc.text(partnerBrand.brandName || "Apex Holidays", brandTextX, 12);
+  doc.text(partnerBrand.brandName || "Happy Holidays", brandTextX, 12);
 
   doc.setFont("helvetica", "normal");
   doc.setFontSize(8);

@@ -820,7 +820,7 @@ const PageHeader = ({ section }: { section?: string }) => {
       <View style={[s.headerLine, { backgroundColor: partnerBrand.accentColor || C.cu }]} />
       <View style={s.headerInner}>
         <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-          {partnerBrand.logoUrl && partnerBrand.logoUrl !== "/logo.png" ? (
+          {partnerBrand.logoUrl && partnerBrand.logoUrl !== "/happy-holidays-logo.svg" ? (
             <Image
               src={resolveFranchisePdfLogo(partnerBrand.logoUrl)}
               style={{ width: 14, height: 14, objectFit: "contain" }}

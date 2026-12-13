@@ -87,7 +87,7 @@ const formatDateSafe = (d?: string) => {
   }
 };
 
-const getLogoImg = (file = "logo.png") => {
+const getLogoImg = (file = "happy-holidays-logo.svg") => {
   if (typeof window !== "undefined" && window.location?.origin) {
     return `${window.location.origin}/${file}`;
   }

@@ -1,6 +1,6 @@
 "use client";
 
-const MOCK_DB_KEY = "letslive_franchise_mock_db_v2";
+const MOCK_DB_KEY = "letslive_franchise_mock_db_v3";
 
 interface MockStaff {
   _id: string;
@@ -46,7 +46,7 @@ function createInitialMockDb(): MockDb {
       _id: "st-fr-1",
       firstName: "Rohan",
       lastName: "Deshmukh",
-      email: "owner@partner.letslivetours.com",
+      email: "owner@happyholidays.example",
       role: "admin",
       department: "both",
       activeLeadsCount: 2,
@@ -57,7 +57,7 @@ function createInitialMockDb(): MockDb {
       _id: "st-fr-2",
       firstName: "Sneha",
       lastName: "Kulkarni",
-      email: "manager@partner.letslivetours.com",
+      email: "manager@happyholidays.example",
       role: "sales-manager",
       department: "sales",
       activeLeadsCount: 3,
@@ -68,7 +68,7 @@ function createInitialMockDb(): MockDb {
       _id: "st-fr-3",
       firstName: "Aarav",
       lastName: "Joshi",
-      email: "staff@partner.letslivetours.com",
+      email: "staff@happyholidays.example",
       role: "sales-staff",
       department: "sales",
       activeLeadsCount: 1,
@@ -79,7 +79,7 @@ function createInitialMockDb(): MockDb {
       _id: "st-fr-4",
       firstName: "Meera",
       lastName: "Patil",
-      email: "ops@partner.letslivetours.com",
+      email: "ops@happyholidays.example",
       role: "ops-staff",
       department: "ops",
       activeLeadsCount: 0,

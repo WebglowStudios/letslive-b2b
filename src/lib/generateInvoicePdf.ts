@@ -65,7 +65,7 @@ export function generateInvoicePdf(data: InvoiceData): void {
   doc.setFont("helvetica", "bold");
   doc.setFontSize(14);
   doc.setTextColor(255, 255, 255);
-  doc.text(partnerBrand.brandName || "Apex Holidays", brandX, 14);
+  doc.text(partnerBrand.brandName || "Happy Holidays", brandX, 14);
 
   doc.setFont("helvetica", "normal");
   doc.setFontSize(8);

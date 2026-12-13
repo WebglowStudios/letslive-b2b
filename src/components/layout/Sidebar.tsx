@@ -62,12 +62,11 @@ const navSections: { title: string; sectionBadge?: string; items: NavItem[] }[] 
   },
   {
     title: "Micro Bookings",
-    sectionBadge: "TESTING",
     items: [
-      { label: "Micro Enquiries", href: "/micro-bookings/enquiries", icon: <MessageSquare size={20} />, badge: "TEST" },
-      { label: "Micro Bookings", href: "/micro-bookings", icon: <Ticket size={20} />, badge: "TEST" },
-      { label: "Create Micro", href: "/micro-bookings/new", icon: <PlusCircle size={20} />, badge: "TEST" },
-      { label: "Micro Ops & P&L", href: "/micro-bookings/ops", icon: <Layers size={20} />, badge: "TEST" },
+      { label: "Micro Enquiries", href: "/micro-bookings/enquiries", icon: <MessageSquare size={20} /> },
+      { label: "Micro Bookings", href: "/micro-bookings", icon: <Ticket size={20} /> },
+      { label: "Create Micro", href: "/micro-bookings/new", icon: <PlusCircle size={20} /> },
+      { label: "Micro Ops & P&L", href: "/micro-bookings/ops", icon: <Layers size={20} /> },
     ],
   },
   {
@@ -135,7 +134,7 @@ export default function Sidebar() {
               <span className="text-cyan-400"> {brand.brandSuffix || "Partner"}</span>
             </div>
             <p className="text-[10px] text-slate-400 uppercase tracking-wider truncate">
-              {brand.planTier} Franchise · Isolated CRM
+              {brand.planTier} Franchise · Partner Portal
             </p>
           </Link>
         )}

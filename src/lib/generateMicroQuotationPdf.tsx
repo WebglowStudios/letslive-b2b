@@ -30,7 +30,7 @@ const C = {
   white: "#ffffff",
 };
 
-function getLogoImg(file = "logo.png"): string {
+function getLogoImg(file = "happy-holidays-logo.svg"): string {
   if (typeof window !== "undefined" && window.location?.origin) {
     return `${window.location.origin}/${file}`;
   }

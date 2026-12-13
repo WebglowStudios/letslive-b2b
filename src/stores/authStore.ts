@@ -3,14 +3,14 @@ import { User } from "@/types";
 
 export const FRANCHISE_MOCK_ACCOUNTS: { label: string; email: string; password: string; user: User }[] = [
   {
-    label: "Franchise Owner (Admin)",
-    email: "owner@partner.letslivetours.com",
+    label: "Branch Owner (Admin)",
+    email: "owner@happyholidays.example",
     password: "franchise123",
     user: {
       _id: "st-fr-1",
       firstName: "Rohan",
       lastName: "Deshmukh",
-      email: "owner@partner.letslivetours.com",
+      email: "owner@happyholidays.example",
       role: "admin",
       isActive: true,
       createdAt: "2026-01-10T09:00:00.000Z",
@@ -18,13 +18,13 @@ export const FRANCHISE_MOCK_ACCOUNTS: { label: string; email: string; password: 
   },
   {
     label: "Sales Manager",
-    email: "manager@partner.letslivetours.com",
+    email: "manager@happyholidays.example",
     password: "franchise123",
     user: {
       _id: "st-fr-2",
       firstName: "Sneha",
       lastName: "Kulkarni",
-      email: "manager@partner.letslivetours.com",
+      email: "manager@happyholidays.example",
       role: "sales-manager",
       isActive: true,
       createdAt: "2026-02-01T09:00:00.000Z",
@@ -32,13 +32,13 @@ export const FRANCHISE_MOCK_ACCOUNTS: { label: string; email: string; password: 
   },
   {
     label: "Sales Rep",
-    email: "staff@partner.letslivetours.com",
+    email: "staff@happyholidays.example",
     password: "franchise123",
     user: {
       _id: "st-fr-3",
       firstName: "Aarav",
       lastName: "Joshi",
-      email: "staff@partner.letslivetours.com",
+      email: "staff@happyholidays.example",
       role: "sales-staff",
       isActive: true,
       createdAt: "2026-03-12T09:00:00.000Z",
@@ -46,13 +46,13 @@ export const FRANCHISE_MOCK_ACCOUNTS: { label: string; email: string; password: 
   },
   {
     label: "Ops Coordinator",
-    email: "ops@partner.letslivetours.com",
+    email: "ops@happyholidays.example",
     password: "franchise123",
     user: {
       _id: "st-fr-4",
       firstName: "Meera",
       lastName: "Patil",
-      email: "ops@partner.letslivetours.com",
+      email: "ops@happyholidays.example",
       role: "ops-staff",
       isActive: true,
       createdAt: "2026-04-05T09:00:00.000Z",
@@ -61,7 +61,7 @@ export const FRANCHISE_MOCK_ACCOUNTS: { label: string; email: string; password: 
 ];
 
 const FALLBACK_PASSWORDS = new Set(["franchise123", "admin123"]);
-const STORAGE_USER_KEY = "franchise_mock_user_v1";
+const STORAGE_USER_KEY = "franchise_user_v2";
 
 interface AuthState {
   user: User | null;
@@ -79,7 +79,7 @@ export const useAuthStore = create<AuthState>((set) => ({
     const cleanEmail = email.trim().toLowerCase();
     const matched = FRANCHISE_MOCK_ACCOUNTS.find((a) => a.email.toLowerCase() === cleanEmail);
 
-    // Accept configured mock credentials (or legacy admin@letslivetours.in / admin123 alias)
+    // Accept configured credentials (or legacy admin alias)
     const userToUse =
       matched && FALLBACK_PASSWORDS.has(password)
         ? matched.user
@@ -97,7 +97,7 @@ export const useAuthStore = create<AuthState>((set) => ({
 
     return {
       success: false,
-      message: "Invalid mock credentials. Use one of the demo partner accounts below (password: franchise123).",
+      message: "Invalid credentials. Please check your email and password.",
     };
   },
 
